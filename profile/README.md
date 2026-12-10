@@ -1,0 +1,48 @@
+<h1 align="center">Word Bank</h1>
+
+<p align="center">
+  <a href="https://wordbankapp.com">
+    <img src="https://wordbankapp.com/favicon.png" alt="Word Bank logo" width="160">
+  </a>
+</p>
+
+<p align="center"><strong>Turn the books you read into vocabulary you keep.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/wordbank-project/word-bank-app/releases/latest"><img src="https://img.shields.io/badge/Download-Android%20(beta)-208AEF?logo=android&logoColor=white" alt="Download for Android (beta)"></a>
+  <a href="https://app.wordbankapp.com"><img src="https://img.shields.io/badge/Open-Web%20app-208AEF" alt="Open the web app"></a>
+</p>
+
+Word Bank is a free, open source reading companion. Track your books, and save each word that stops you with its definition, your own sentence and your notes. No account needed.
+
+### 🌐 Explore Word Bank
+
+- 📱 **[Download the Android beta](https://github.com/wordbank-project/word-bank-app/releases/latest)**
+- 💻 **[Open the web app](https://app.wordbankapp.com)**
+- 🏠 **[Visit the website](https://wordbankapp.com)**
+- 📖 **[Read the full overview](https://github.com/wordbank-project/word-bank#readme)**
+
+---
+
+### 📦 Repositories
+
+| Repository | What's inside |
+| --- | --- |
+| [word-bank](https://github.com/wordbank-project/word-bank) | Project overview and issues: start here |
+| [word-bank-app](https://github.com/wordbank-project/word-bank-app) | The Android and web app (Expo / React Native) |
+| [word-bank-server](https://github.com/wordbank-project/word-bank-server) | Community word feed and AI features (Express) |
+| [word-bank-site](https://github.com/wordbank-project/word-bank-site) | The website (Astro) |
+| [wiktapi.dev](https://github.com/wordbank-project/wiktapi.dev) | Multilingual dictionary API (fork) |
+
+---
+
+### 🤝 Contributing
+
+Code, translations and bug reports are all welcome. Fork the repository you want to change and open a pull request. The [architecture and setup notes](https://github.com/wordbank-project/word-bank#architecture) will get you running.
+
+### 💬 Get involved
+
+- 🐞 [Report a bug or suggest a feature](https://github.com/wordbank-project/word-bank/issues/new)
+- 🌍 [Request a dictionary language](https://github.com/wordbank-project/word-bank#want-another-language)
+- ⭐ [Star Word Bank](https://github.com/wordbank-project/word-bank)
+- ❤️ [Support the project](https://wordbankapp.com/support)
