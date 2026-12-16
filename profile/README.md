@@ -33,6 +33,7 @@ Word Bank is a free, open source reading companion. Track your books, and save e
 | [word-bank-server](https://github.com/wordbank-project/word-bank-server) | Community word feed and AI features (Express) |
 | [word-bank-site](https://github.com/wordbank-project/word-bank-site) | The website (Astro) |
 | [wiktapi.dev](https://github.com/wordbank-project/wiktapi.dev) | Multilingual dictionary API (fork) |
+| [random-reads](https://github.com/wordbank-project/random-reads) | Random words, sentences and books in English, Dutch and French ([npm package](https://www.npmjs.com/package/random-reads)) |
 
 ---
 
@@ -44,5 +45,6 @@ Code, translations and bug reports are all welcome. Fork the repository you want
 
 - 🐞 [Report a bug or suggest a feature](https://github.com/wordbank-project/word-bank/issues/new)
 - 🌍 [Request a dictionary language](https://github.com/wordbank-project/word-bank#want-another-language)
+- ✍️ [Add your language to random-reads](https://github.com/wordbank-project/random-reads/blob/main/CONTRIBUTING.md)
 - ⭐ [Star Word Bank](https://github.com/wordbank-project/word-bank)
 - ❤️ [Support the project](https://wordbankapp.com/support)
