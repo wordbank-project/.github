@@ -43,8 +43,8 @@ Code, translations and bug reports are all welcome. Fork the repository you want
 
 ### 💬 Get involved
 
+- ⭐ [Star Word Bank](https://github.com/wordbank-project/word-bank)
 - 🐞 [Report a bug or suggest a feature](https://github.com/wordbank-project/word-bank/issues/new)
 - 🌍 [Request a dictionary language](https://github.com/wordbank-project/word-bank#want-another-language)
-- ✍️ [Add your language to random-reads](https://github.com/wordbank-project/random-reads/blob/main/CONTRIBUTING.md)
-- ⭐ [Star Word Bank](https://github.com/wordbank-project/word-bank)
+- ✍️ [Add your language to the random-reads libary](https://github.com/wordbank-project/random-reads/blob/main/CONTRIBUTING.md)
 - ❤️ [Support the project](https://wordbankapp.com/support)
