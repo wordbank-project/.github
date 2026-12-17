@@ -10,7 +10,14 @@
 
 <p align="center">
   <a href="https://github.com/wordbank-project/word-bank-app/releases/latest"><img src="https://img.shields.io/badge/Download-Android%20(beta)-208AEF?logo=android&logoColor=white" alt="Download for Android (beta)"></a>
-  <a href="https://app.wordbankapp.com"><img src="https://img.shields.io/badge/Open-Web%20app-208AEF" alt="Open the web app"></a>
+</p>
+
+<p align="center">
+  <a href="https://app.wordbankapp.com"><img src="badges/web-app.svg" alt="Launch as Web App" height="40" align="middle"></a>&nbsp;
+  <a href="TODO_APP_STORE_URL"><img src="badges/app-store.svg" alt="Download on the App Store" height="40" align="middle"></a>
+  <a href="TODO_GOOGLE_PLAY_URL"><img src="badges/google-play.png" alt="Get it on Google Play" height="60" align="middle"></a>
+  <a href="TODO_FDROID_URL"><img src="badges/f-droid.png" alt="Get it on F-Droid" height="60" align="middle"></a>
+  <a href="TODO_FLATHUB_URL"><img src="badges/flathub.svg" alt="Get it on Flathub" height="40" align="middle"></a>
 </p>
 
 Word Bank is a free, open source reading companion. Track your books, and save each word that stops you with its definition, your own sentence and your notes. No account needed.
